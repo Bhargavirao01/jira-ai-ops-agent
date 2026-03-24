@@ -1,20 +1,37 @@
 # 🤖 Jira-Sentience: Autonomous AI Project Ops Agent
 
-**Jira-Sentience** ek smart Python agent hai jo **Jira Cloud API** aur **Google Gemini AI** ko combine karta hai. Ye tool project management mein "Human Touch" wapis laane ke liye banaya gaya hai.
+**Jira-Sentience** is an intelligent Python-based agent that seamlessly integrates the **Jira Cloud API** with **Google Gemini AI**. This tool was developed to bridge the gap between automated project tracking and empathetic team leadership, bringing a "Human Touch" back to project management.
+
+---
 
 ## 🌟 Key Features
-- **Stuck-Task Detection:** JQL queries ka use karke un tasks ko dhoondta hai jo 2+ din se "In Progress" hain.
-- **Humanized Follow-ups:** Gemini Pro AI ka use karke empathetic aur kind follow-up drafts generate karta hai (robotic messages ki jagah).
-- **Growth-Focused:** Specifically designed for Growth Associates to manage team velocity without being pushy.
+
+* **Smart Stuck-Task Detection:** Leverages advanced **JQL (Jira Query Language)** to automatically identify tasks that have been "In Progress" for more than 48 hours without a status update.
+* **Humanized AI Follow-ups:** Utilizes **Gemini Pro AI** to analyze task context and generate warm, empathetic follow-up drafts, replacing cold, robotic automated reminders.
+* **Growth-Centric Design:** Purpose-built for **Growth Associates** and PMO leads to maintain team velocity and accountability without creating "follow-up fatigue."
+
+---
 
 ## 🛠️ Tech Stack
-- **Language:** Python 3.9
-- **AI Model:** Google Gemini Pro
-- **API:** Jira REST API (v3)
-- **Environment:** macOS / Virtualenv
 
-## 🚀 Setup & Installation
-1. **Clone the repo:**
-   ```bash
-   git clone [https://github.com/your-username/jira-ai-ops-agent.git](https://github.com/your-username/jira-ai-ops-agent.git)
-   cd jira-ai-ops-agent
+* **Language:** Python 3.9
+* **AI Engine:** Google Gemini Pro (Generative AI)
+* **API Integration:** Jira REST API (v3)
+* **Environment:** macOS / Virtualenv
+
+---
+
+## 🚀 Getting Started
+
+### 1. Prerequisites
+- Python 3.9+
+- A Jira Cloud Account & API Token
+- A Google AI Studio API Key (Gemini)
+
+### 2. Installation
+```bash
+# Clone the repository
+git clone [https://github.com/Bhargavirao01/jira-ai-ops-agent.git](https://github.com/Bhargavirao01/jira-ai-ops-agent.git)
+
+# Install dependencies
+pip install requests google-generativeai python-dotenv
